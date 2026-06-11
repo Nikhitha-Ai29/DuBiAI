@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#1A0B2E"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DuBiAI"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Powered by Luna"
+        android:textColor="#E0B3FF"
+        android:textSize="18sp"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/micButton"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:text="🌙\nSpeak"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:backgroundTint="#A855F7"
+        android:elevation="15dp"
+        android:layout_marginTop="40dp" />
+
+</LinearLayout>
